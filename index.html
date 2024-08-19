@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Webmail Di9x">
+    <meta name="keywords" content="webmail, webmail di9x, webmail di9x nceq9">
+    <meta name="author" content="Trần Văn Duy">
+    <link rel="icon"
+        href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+CiAgPGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDUiIGZpbGw9IiM2NjdlZWEiIC8+CiAgPHBhdGggZD0iTTMwIDM1bDIwIDE1IDIwLTE1djMwTDUwIDgwIDMwIDY1VjM1eiIgZmlsbD0iI2ZmZiIgLz4KPC9zdmc+"
+        type="image/x-icon">
+    <meta property="og:url" content="https://webmail.di9x.com" />
+    <meta property="og:title" content="Webmail Di9x" />
+    <meta property="og:image"
+        content="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+CiAgPGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDUiIGZpbGw9IiM2NjdlZWEiIC8+CiAgPHBhdGggZD0iTTMwIDM1bDIwIDE1IDIwLTE1djMwTDUwIDgwIDMwIDY1VjM1eiIgZmlsbD0iI2ZmZiIgLz4KPC9zdmc+" />
+    <meta width="1200" height="630" property="og:image:width" content="600" />
+    <meta property="og:description" content="Webmail Di9x">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Test Mail - Di9x</title>
+
+</head>
+
+<body>
+    <div id="login-page" class="login-container">
+        <form class="login-form" onsubmit="login(event)">
+            <h2>Đăng Nhập Webmail</h2>
+            <div class="form-group">
+                <input type="password" id="password" required>
+                <label for="password">Mật khẩu</label>
+            </div>
+            <button type="submit" class="btn">Đăng Nhập</button>
+        </form>
+    </div>
+
+    <div id="email-page" class="container" style="display: none;">
+        <div class="email-container">
+            <div class="email-sidebar">
+                <div class="email-logo">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCI+CiAgPGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDUiIGZpbGw9IiM2NjdlZWEiIC8+CiAgPHBhdGggZD0iTTMwIDM1bDIwIDE1IDIwLTE1djMwTDUwIDgwIDMwIDY1VjM1eiIgZmlsbD0iI2ZmZiIgLz4KPC9zdmc+"
+                        alt="Logo">
+                </div>
+                <div class="email-address">
+                    <span class="email-address-text">nceq9.test@inbox.testmail.app</span>
+                    <svg class="copy-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" onclick="copyEmailAddress()">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                </div>
+                <div class="email-list" id="email-list"></div>
+            </div>
+            <div class="email-content" id="email-content"></div>
+        </div>
+        <button class="refresh-btn" onclick="refreshEmails()">↻</button>
+        <div id="notification" class="notification"></div>
+    </div>
+
+    <script src="./js/scripts.js"></script>
+</body>
+
+</html>
